@@ -1,0 +1,116 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="https://cdn-1.webcatalog.io/catalog/sessions-us/sessions-us-social-preview.png?v=1714781632754" type="image/x-icon">
+    <title>Session #2</title>
+</head>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+        /* height: 100vh; */
+        background-color: rgba(0, 0, 0, 0.916);
+        color: white;
+    }
+
+    button {
+        width: 100px;
+        height: 40px;
+        background-color: brown;
+        font-size: 32px;
+        color: white;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.2s ease;
+    }
+
+    button:active {
+        transform: scale(1.1);
+    }
+
+    button:hover {
+        background-color: rgba(248, 130, 130, 0.562);
+    }
+
+    span {
+        font-size: 48px;
+        font-weight: bold;
+    }
+
+    hr {
+        width: 70%;
+        border-width: 2px;
+        border-color: black;
+    }
+</style>
+
+<body>
+    <main>
+        <div class="container-counter"
+            style="width: 100%; display: flex;flex-direction: column ;justify-content: center; align-items: center; gap: 10px; margin: 1% 0;">
+            <h1>Session #2</h1>
+        </div>
+        <hr>
+        <div class="container" style="display: flex; justify-content: space-evenly; flex-wrap: wrap;">
+            <div class="container-problem"
+                style="display: flex;flex-direction: column ;justify-content: center; align-items: center; gap: 2px; margin: .5% 0;">
+                <h2>Problem</h2>
+                <h3>Counter</h3>
+                <span class="counter_problem">0</span>
+                <div class="btn-counter" style="display: flex; gap: 20px;">
+                    <button id="decrease_problem">-</button>
+                    <button id="increase_problem">+</button>
+                </div>
+            </div>
+            <div class="container-bug"
+                style="display: flex;flex-direction: column ;justify-content: center; align-items: center; gap: 2px; margin: .5% 0;">
+                <h2>Bug</h2>
+                <h3>Counter</h3>
+                <span class="counter_bug">0</span>
+                <div class="btn-counter" style="display: flex; gap: 20px;">
+                    <button id="decrease_bug">-</button>
+                    <button id="increase_bug">+</button>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script>
+        const counterProblemDiv = document.querySelector('.counter_problem');
+        const increaseProblemBtn = document.getElementById('increase_problem');
+        const decreaseProblemBtn = document.getElementById('decrease_problem');
+
+        const counterBugDiv = document.querySelector('.counter_bug');
+        const increaseBugBtn = document.getElementById('increase_bug');
+        const decreaseBugBtn = document.getElementById('decrease_bug');
+        let countProblem = 0;
+        let countBug = 0;
+
+        // 1- Problem
+        increaseProblemBtn.addEventListener('click', () => {
+            // countProblem += 1;
+            // counterProblemDiv.textContent = countProblem;
+        });
+        decreaseProblemBtn.addEventListener('click', () => {
+            // countProblem -= 1;
+            // counterProblemDiv.textContent = countProblem;
+        });
+
+        // 2- Bug
+        increaseBugBtn.addEventListener('click', () => {
+            countBug -= 1;
+            counterBugDiv.textContent = countBug;
+        });
+        decreaseBugBtn.addEventListener('click', () => {
+            countBug += 1;
+            counterBugDiv.textContent = countBug;
+        });
+    </script>
+</body>
+
+</html>
